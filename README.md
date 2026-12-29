@@ -14,10 +14,6 @@ I am an Information Technology student working towards a career in data engineer
 
 ---
 
-### Currently Building
-
-**SQL Data Warehouse and Analytics Project:** A SQL Server warehouse that combines CRM and ERP data using Bronze, Silver and Gold layers.
----
 
 ### Tech Stack & Tools
 
