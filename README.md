@@ -1,15 +1,22 @@
 # Hey, I'm Nandini Jha
-### Data Analyst | IT Student
 
-I am an Information Technology student interested in data analysis, Python programming, and building practical projects. I like working with data, writing clean code, and learning how to build useful tools using Python and SQL.
+### Aspiring Data Engineer | IT Student
+
+I am an Information Technology student working towards a career in data engineering. I like working with data, writing clean code, and building practical projects using Python and SQL.
 
 ---
 
 ### What I Do
-* Data Analysis: Cleaning data, writing SQL queries, and analyzing datasets using Python.
-* Problem Solving: Practicing Data Structures and Algorithms in Python.
-* AI Tools: Building simple web apps using Streamlit and Gemini API.
 
+- **Data Engineering:** Learning data warehousing, ETL pipelines and data modeling with SQL Server.
+- **Data Analysis:** Cleaning data, writing SQL queries, and analyzing datasets using Python.
+- **AI Tools:** Building simple web apps using Streamlit and Gemini API.
+
+---
+
+### Currently Building
+
+**SQL Data Warehouse and Analytics Project:** A SQL Server warehouse that combines CRM and ERP data using Bronze, Silver and Gold layers.
 ---
 
 ### Tech Stack & Tools
