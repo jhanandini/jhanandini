@@ -31,6 +31,7 @@ I am an Information Technology student working towards a career in data engineer
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :--- |
+| **SQL Data Warehouse Project** | Modern data warehouse built with Medallion Architecture (Bronze, Silver, Gold layers) to integrate CRM and ERP sales data for reporting and analytics. | SQL Server, T-SQL, SSMS, Draw.io | [Repo](https://github.com/jhanandini/sql-data-warehouse-project) |
 | **AgriChain Analytics** | Supply chain analytics dashboard with price trend tracking and AI summary. | Python, Pandas, Streamlit, Gemini API | [Repo](https://github.com/jhanandini/agrichain-analytics) |
 | **Ecommerce Analytics Engine** | Data pipeline for processing sales data and generating automated reports. | Python, Pandas, SQLite, Gemini API | Private |
 | **AI Meeting Notes Summarizer** | Web application that takes raw meeting text and generates structured summaries. | Python, Streamlit, Gemini API | [Repo](https://github.com/jhanandini/ai-meeting-notes-summarizer) |
